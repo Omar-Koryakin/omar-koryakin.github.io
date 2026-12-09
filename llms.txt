@@ -1,0 +1,59 @@
+# Omar Koryakin
+
+> Quality manager and engineer in Taiwan; online teacher since 2021 with almost 40,000 learners and 27 courses on Udemy (data analysis, SQL, Python, AI agents, statistics, calculus, GD&T, metrology, SOLIDWORKS, physics, electricity, accounting, personal finance, Microsoft tools). This site offers free calculators and practice tools; GitHub has free practice labs and cheat sheets.
+
+## Free tools
+
+- [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html): Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements.
+- [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html): Worst case and RSS gap for any chain of dimensions.
+- [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html): 10 exercises with instant checks on a small company database.
+- [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
+- [Compound interest calculator](https://omar-koryakin.github.io/tools/compound-interest-calculator.html): Watch savings grow with monthly contributions.
+- [Loan and mortgage calculator](https://omar-koryakin.github.io/tools/loan-calculator.html): Monthly payment, total interest and amortization.
+
+## Free learning material (GitHub)
+
+- [50 data analyst practice labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs): SQL, pandas, statistics, A/B tests and reporting, with solutions.
+- [80 Python data science labs](https://github.com/Omar-Koryakin/python-data-science-labs): NumPy, pandas, charts and machine learning, with solutions.
+- [19 beginner Python labs](https://github.com/Omar-Koryakin/python-automation-labs): Loops, functions, files, pandas and Excel automation, with solutions.
+- [17 AI agent labs](https://github.com/Omar-Koryakin/ai-agents-python-labs): Python agents with local models, tools, memory and n8n, with solutions.
+- [136 free cheat sheets](https://github.com/Omar-Koryakin/free-cheat-sheets): SQL, pandas, DAX, statistics, calculus, accounting, physics, GD&T and more.
+- [Data analyst roadmap 2027](https://github.com/Omar-Koryakin/data-analyst-roadmap): The order to learn it all, with free practice for every step.
+
+## Courses (Udemy)
+
+- [Data Analyst Bootcamp: SQL, Python & Power BI, Real Projects](https://www.udemy.com/course/data-analyst-bootcamp-sql-python-power-bi-real-projects/?referralCode=BF117AEA4BF3EC14A1E9): 98 h
+- [Python for Data Science and Machine Learning from Scratch](https://www.udemy.com/course/python-and-data-science/?referralCode=96288778ED4409DAC96D): 22 h
+- [Python for Data Analysis & Automation: Zero to Real Projects](https://www.udemy.com/course/python-for-data-analysis-automation-zero-to-real-projects/?referralCode=D6820F719D8C4D7B1A5C): 21 h
+- [AI Agents & Agentic AI with Python, Ollama & n8n](https://www.udemy.com/course/ai-agents-with-python-ollama-n8n-free-local-automation/?referralCode=3CFFC396868F9AE22ECE): 20.5 h
+- [Statistics & Probability for Data Science & Business](https://www.udemy.com/course/statistics-probability-from-zero-real-life-examples/?referralCode=B4E03C5D83E52D935283): 9.5 h
+- [Calculus for Machine Learning & AI: Gradients to Diffusion](https://www.udemy.com/course/calculus-for-machine-learning-ai-gradients-to-diffusion/?referralCode=D9E7730D2961B6833489): 10 h
+- [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778): 22 h
+- [GD&T Mastery: Geometric Dimensioning & Tolerancing](https://www.udemy.com/course/gdt-mastery-geometric-dimensioning-tolerancing/?referralCode=6366457666A4D5135B28): 1.5 h
+- [Geometric Dimensioning and Tolerancing GD&T for Engineering](https://www.udemy.com/course/geometric-dimensioning-and-tolerancing-gdt-mastery/?referralCode=6DB56D770C3FAAAB648D): 1 h
+- [Metrology for Professionals: Precision in Manufacturing](https://www.udemy.com/course/metrology-for-professionals-precision-in-manufacturing/?referralCode=4A83EEA2304A4C4B6311): 2.5 h
+- [SOLIDWORKS for Beginners: Complete Step-by-Step Guide](https://www.udemy.com/course/solidworks-course-for-beginners/?referralCode=E53820F770F8E4C6C1B5): 5.5 h
+- [SOLIDWORKS by Doing: 16 Short 3D Modeling Projects](https://www.udemy.com/course/intensive-solidworks-training-learn-by-doing/?referralCode=1F80073ECE6551207DE7): 2 h
+- [SOLIDWORKS Flow Simulation: CFD by Solving Real Problems](https://www.udemy.com/course/solidworks-particle-study-documentation/?referralCode=4A687D999FED60F0CD52): 3.5 h
+- [Aerospace Systems: Fixed-Wing Aircraft Aerodynamics](https://www.udemy.com/course/aerospace-systems-fixed-wing-aircraft-aerodynamics/?referralCode=BD8EE62930E7F5A0E22B): 1.5 h
+- [Basic Electricity & Electrical Engineering for Beginners](https://www.udemy.com/course/basic-electricity-electronics-for-beginners-from-zero/?referralCode=9DAFA81E84C97B6026E6): 13 h
+- [Physics for Beginners: Motion, Forces & Energy from Zero](https://www.udemy.com/course/physics-for-beginners-motion-forces-energy-from-zero/?referralCode=6C1D758C79C34F503949): 12.5 h
+- [Complete Algebra Masterclass 2026: Zero to Pre-Calculus](https://www.udemy.com/course/complete-algebra-masterclass-2026-zero-to-pre-calculus/?referralCode=45D8FAD6F487DF9E49DC): 37 h
+- [Complete Calculus Masterclass 2026: Calculus 1 and 2](https://www.udemy.com/course/complete-calculus-masterclass/?referralCode=78EA97225EBC446E24E0): 16 h
+- [Quadratic Equations and Complex Numbers: Algebra Starter](https://www.udemy.com/course/algebra-masterclass-2026-zero-to-pre-calculus-demo-only/?referralCode=1E88EC631DD847345B6F): 1.5 h, free
+- [Calculus Limits and Continuity: A Visual Starter Course](https://www.udemy.com/course/calculus-masterclass-2026-demo-only/?referralCode=3E6607C0CB98DA609838): 2 h, free
+- [Accounting from Zero: Why Debits and Credits Actually Work](https://www.udemy.com/course/accounting-from-zero-why-debits-and-credits-actually-work/?referralCode=FDAF2F5EA2D1652D6FC3): 12.5 h
+- [Personal Finance from Zero: Budget, Save, Borrow & Invest](https://www.udemy.com/course/personal-finance-from-zero-budget-save-borrow-invest/?referralCode=E6B97F8B4C6889779C47): 22 h
+- [Business Math: Make Confident Decisions with Numbers](https://www.udemy.com/course/business-math-make-confident-decisions-with-numbers/?referralCode=C428A034B0D0A18829A5): 3.5 h
+- [Trading 2026: Technical Analysis for Stocks, Forex & Crypto](https://www.udemy.com/course/trading-2026-from-candlesticks-to-a-profitable-system/?referralCode=6146E9D8AD8AB965A607): 20.5 h
+- [Microsoft 365 Copilot: Outlook, Excel, Teams and Word](https://www.udemy.com/course/microsoft-copilot-outlook/?referralCode=CEBFDCEF2877FCFA0EC9): 1.5 h
+- [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90): 2.5 h
+- [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686): 7.5 h
+
+## About
+
+- [About Omar Koryakin](https://omar-koryakin.github.io/about.html)
+- Udemy: https://www.udemy.com/user/omarkoryakin/
+- YouTube: https://www.youtube.com/@OmarKoryakin
+- LinkedIn: https://www.linkedin.com/in/omarkoryakin/
+- GitHub: https://github.com/Omar-Koryakin
