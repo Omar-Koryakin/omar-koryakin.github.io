@@ -30,11 +30,11 @@ function pa(n,c,p){if(p<=0)return 1;if(p>=1)return c>=n?1:0;let s=0;for(let k=0;
 function inv(n,c,t){let lo=1e-9,hi=1-1e-9;for(let i=0;i<80;i++){const m=(lo+hi)/2;pa(n,c,m)>t?lo=m:hi=m}return (lo+hi)/2}
 function draw(){const n=Math.round(+document.getElementById('n').value),c=Math.round(+document.getElementById('c').value),o=document.getElementById('out');
 if(!(n>=1&&n<=5000)||!(c>=0&&c<n)){o.innerHTML='<span class=bad>n must be 1 to 5000 and c smaller than n.</span>';return}
-const p95=inv(n,c,.95),p10=inv(n,c,.10),pmax=Math.min(1,p10*1.6),W=620,H=300,L=50,B=40;let path='';
-for(let i=0;i<=200;i++){const p=pmax*i/200,x=L+(W-L-10)*i/200,y=H-B-(H-B-10)*pa(n,c,p);path+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
-let ax='';for(let i=0;i<=5;i++){const p=pmax*i/5,x=L+(W-L-10)*i/5;ax+=`<line x1="${x}" y1="${H-B}" x2="${x}" y2="${H-B+5}" stroke="#555"/><text x="${x}" y="${H-B+20}" font-size="12" text-anchor="middle">${(p*100).toFixed(p*100<10?1:0)}%</text>`}
-for(let i=0;i<=4;i++){const y=H-B-(H-B-10)*i/4;ax+=`<line x1="${L}" y1="${y}" x2="${W-10}" y2="${y}" stroke="#e3e7ee"/><text x="${L-8}" y="${y+4}" font-size="12" text-anchor="end">${i*25}%</text>`}
-const mk=(p,v,col)=>{const x=L+(W-L-10)*p/pmax,y=H-B-(H-B-10)*v;return `<circle cx="${x}" cy="${y}" r="5" fill="${col}"/>`};
+const p95=inv(n,c,.95),p10=inv(n,c,.10),pmax=Math.min(1,p10*1.6),W=640,H=300,L=72,B=40;let path='';
+for(let i=0;i<=200;i++){const p=pmax*i/200,x=L+(W-L-30)*i/200,y=H-B-(H-B-10)*pa(n,c,p);path+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+let ax='';for(let i=0;i<=5;i++){const p=pmax*i/5,x=L+(W-L-30)*i/5;ax+=`<line x1="${x}" y1="${H-B}" x2="${x}" y2="${H-B+5}" stroke="#555"/><text x="${x}" y="${H-B+20}" font-size="12" text-anchor="middle">${(p*100).toFixed(p*100<10?1:0)}%</text>`}
+for(let i=0;i<=4;i++){const y=H-B-(H-B-10)*i/4;ax+=`<line x1="${L}" y1="${y}" x2="${W-30}" y2="${y}" stroke="#e3e7ee"/><text x="${L-8}" y="${y+4}" font-size="12" text-anchor="end">${i*25}%</text>`}
+const mk=(p,v,col)=>{const x=L+(W-L-30)*p/pmax,y=H-B-(H-B-10)*v;return `<circle cx="${x}" cy="${y}" r="5" fill="${col}"/>`};
 o.innerHTML=`<p class="big">95% accepted at ${(p95*100).toFixed(2)}% defective · 10% accepted at ${(p10*100).toFixed(2)}% (LTPD)</p>
 <svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:640px;background:#fff;border:1px solid #dde3ec;border-radius:10px" role="img" aria-label="OC curve">${ax}
 <path d="${path}" fill="none" stroke="#0e2040" stroke-width="3"/>${mk(p95,.95,'#e8b230')}${mk(p10,.10,'#c0392b')}
