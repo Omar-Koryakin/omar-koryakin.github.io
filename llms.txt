@@ -55,6 +55,9 @@
 - [Quality engineer interview questions](https://omar-koryakin.github.io/quality-engineer-interview-questions.html): 28 questions with model answers from a quality manager.
 - [Which control chart should I use?](https://omar-koryakin.github.io/which-control-chart.html): picks I-MR, X-bar R, X-bar S, p, np, c or u from three questions.
 - [Cpk to ppm table](https://omar-koryakin.github.io/cpk-ppm-table.html): ppm out of spec, yield and sigma level for Cpk 0.33 to 2.0.
+- [Control chart constants](https://omar-koryakin.github.io/control-chart-constants.html): A2, D3, D4, d2, d3, A3, B3, B4, c4 for n = 2 to 25, computed.
+- [OC curve calculator](https://omar-koryakin.github.io/oc-curve-sampling-plan-calculator.html): sampling plan risk, 95% acceptance point and LTPD.
+- [8D report example](https://omar-koryakin.github.io/8d-report-example.html): a full worked 8D from complaint to closure.
 - [Brightline dataset](https://omar-koryakin.github.io/dataset.html): free CC BY manufacturing data (11 tables, sales, production, SPC, Gage R&R, OEE) as CSV and SQLite.
 
 ## Free learning material (GitHub)
