@@ -58,6 +58,8 @@
 - [136 free cheat sheets](https://github.com/Omar-Koryakin/free-cheat-sheets): SQL, pandas, DAX, statistics, calculus, accounting, physics, GD&T and more.
 - [Data analyst roadmap 2027](https://github.com/Omar-Koryakin/data-analyst-roadmap): The order to learn it all, with free practice for every step.
 - [Awesome Quality Engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering): 90 checked free resources: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T.
+- [qualitykit (Python)](https://github.com/Omar-Koryakin/qualitykit): Tested Python functions: Cpk, control charts, Western Electric rules, Gage R&R, uncertainty budgets, OEE.
+- [n8n quality workflows](https://github.com/Omar-Koryakin/n8n-quality-workflows): SPC alerts, complaint to 8D D2 and email triage; the AI runs locally with Ollama.
 
 ## Courses (Udemy)
 
