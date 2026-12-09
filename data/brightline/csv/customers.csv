@@ -1,0 +1,181 @@
+customer_id,customer_code,name,segment,country,city,customer_since
+1,C0001,Ostus Bike Shop,Dealer,Spain,Barcelona,2021-11-05
+2,C0002,Osto Rad & Co,Dealer,France,Paris,2018-06-02
+3,C0003,Velan Rad & Co,Dealer,Germany,Stuttgart,2020-08-30
+4,C0004,Ketta Rad & Co,Dealer,Germany,Berlin,2021-04-09
+5,C0005,Wendan E-Mobility,Brand OEM,Italy,Turin,2022-04-25
+6,C0006,Berex Rad & Co,Dealer,United Kingdom,London,2017-03-24
+7,C0007,Monton Bike Shop,Dealer,Germany,Munich,2024-08-26
+8,C0008,Ketto Cycle Store,Dealer,Austria,Vienna,2024-02-24
+9,C0009,Holia E-Mobility,Brand OEM,Portugal,Porto,2020-01-01
+10,C0010,Bera Parts Distribution,Distributor,Taiwan,Taipei,2022-10-16
+11,C0011,Ardus Bike Shop,Dealer,Austria,Graz,2020-06-12
+12,C0012,Holan Bike Works,Brand OEM,Portugal,Porto,2021-01-09
+13,C0013,Radan Cycle Store,Dealer,Italy,Milan,2024-04-18
+14,C0014,Kaion Parts Distribution,Distributor,Portugal,Lisbon,2024-08-06
+15,C0015,Mara Cycle Store,Dealer,Austria,Vienna,2022-08-03
+16,C0016,Velia Bikes,Brand OEM,Spain,Valencia,2017-04-14
+17,C0017,Corix Rad & Co,Dealer,United States,Austin,2022-04-12
+18,C0018,Ketten Bike Works,Brand OEM,Austria,Vienna,2022-10-14
+19,C0019,Holus Cycle Store,Dealer,Japan,Osaka,2018-11-05
+20,C0020,Venan E-Mobility,Brand OEM,Austria,Graz,2017-04-10
+21,C0021,Kaius Cycle Store,Dealer,Belgium,Antwerp,2021-07-19
+22,C0022,Monten Bike Shop,Dealer,Japan,Osaka,2024-06-26
+23,C0023,Lunen Bike Shop,Dealer,Germany,Hamburg,2017-06-25
+24,C0024,Kettus Rad & Co,Dealer,Netherlands,Amsterdam,2023-09-01
+25,C0025,Rada Cycle Store,Dealer,Italy,Verona,2018-09-27
+26,C0026,Beria Rad & Co,Dealer,Netherlands,Utrecht,2022-10-04
+27,C0027,Bero E-Mobility,Brand OEM,Japan,Tokyo,2023-11-15
+28,C0028,Rioia E-Mobility,Brand OEM,Netherlands,Eindhoven,2019-04-19
+29,C0029,Torer Parts Distribution,Distributor,Germany,Hamburg,2023-06-29
+30,C0030,Mara Rad & Co,Dealer,Belgium,Ghent,2023-01-12
+31,C0031,Marus Cycle Supply,Distributor,Netherlands,Eindhoven,2018-11-22
+32,C0032,Ardex Bike Shop,Dealer,Netherlands,Utrecht,2016-12-07
+33,C0033,Falus Bike Shop,Dealer,Spain,Barcelona,2020-10-29
+34,C0034,Venon Cycles,Brand OEM,Netherlands,Eindhoven,2018-01-06
+35,C0035,Toran Cycle Store,Dealer,Germany,Stuttgart,2018-08-19
+36,C0036,Luner Bike Works,Brand OEM,Germany,Berlin,2023-03-18
+37,C0037,Noren E-Mobility,Brand OEM,Spain,Valencia,2021-06-29
+38,C0038,Velix Rad & Co,Dealer,Netherlands,Utrecht,2021-02-20
+39,C0039,Kaiia Bikes,Brand OEM,Italy,Verona,2019-09-18
+40,C0040,Falex Cycle Store,Dealer,Netherlands,Eindhoven,2023-12-29
+41,C0041,Solo Bike Shop,Dealer,United States,Austin,2023-03-17
+42,C0042,Torex Cycle Store,Dealer,France,Lyon,2020-11-22
+43,C0043,Trenia Cycle Store,Dealer,Italy,Milan,2018-08-04
+44,C0044,Holex Parts Distribution,Distributor,France,Lyon,2021-12-19
+45,C0045,Tora Bike Shop,Dealer,Germany,Cologne,2022-12-14
+46,C0046,Brio Bike Works,Brand OEM,Germany,Stuttgart,2023-01-16
+47,C0047,Ardon Cycle Store,Dealer,Italy,Turin,2016-12-26
+48,C0048,Beren Cycle Supply,Distributor,France,Lille,2021-04-30
+49,C0049,Lunex Bike Shop,Dealer,Germany,Berlin,2024-09-16
+50,C0050,Veno Rad & Co,Dealer,Germany,Berlin,2020-10-05
+51,C0051,Berex Bike Shop,Dealer,France,Paris,2024-10-04
+52,C0052,Montia Rad & Co,Dealer,Italy,Milan,2017-08-07
+53,C0053,Rader Bike Works,Brand OEM,Belgium,Ghent,2017-10-05
+54,C0054,Coran Trading,Distributor,Spain,Barcelona,2022-03-21
+55,C0055,Noria Bike Shop,Dealer,Taiwan,Taipei,2018-11-01
+56,C0056,Rioen E-Mobility,Brand OEM,Germany,Stuttgart,2020-02-21
+57,C0057,Toro Rad & Co,Dealer,Netherlands,Utrecht,2020-07-19
+58,C0058,Sudex Cycle Store,Dealer,Spain,Barcelona,2017-08-03
+59,C0059,Torer Bike Works,Brand OEM,Germany,Cologne,2020-09-21
+60,C0060,Veno Cycle Supply,Distributor,Germany,Cologne,2018-07-01
+61,C0061,Lagoer E-Mobility,Brand OEM,Germany,Hamburg,2018-03-10
+62,C0062,Trena Rad & Co,Dealer,France,Lyon,2021-11-12
+63,C0063,Trener Cycle Store,Dealer,Taiwan,Taipei,2022-05-07
+64,C0064,Venex Rad & Co,Dealer,Belgium,Antwerp,2018-03-07
+65,C0065,Toron Trading,Distributor,France,Paris,2017-04-21
+66,C0066,Vena Cycle Supply,Distributor,Germany,Stuttgart,2022-11-13
+67,C0067,Beren Cycle Store,Dealer,Spain,Valencia,2023-07-20
+68,C0068,Luna Bikes,Brand OEM,United Kingdom,Leeds,2019-08-08
+69,C0069,Solen Cycles,Brand OEM,Austria,Vienna,2021-01-28
+70,C0070,Alpen Bike Shop,Dealer,Austria,Graz,2022-04-27
+71,C0071,Berix Cycle Store,Dealer,Japan,Osaka,2017-10-24
+72,C0072,Monter Cycle Supply,Distributor,Germany,Munich,2022-04-08
+73,C0073,Alpon Trading,Distributor,France,Lyon,2023-09-05
+74,C0074,Vener Cycle Store,Dealer,Netherlands,Amsterdam,2023-05-07
+75,C0075,Rado Bike Shop,Dealer,France,Paris,2021-05-07
+76,C0076,Kettex E-Mobility,Brand OEM,Taiwan,Taichung,2020-03-27
+77,C0077,Alpex Rad & Co,Dealer,Italy,Milan,2021-10-13
+78,C0078,Solix Rad & Co,Dealer,Netherlands,Utrecht,2020-05-31
+79,C0079,Solen Cycle Store,Dealer,Germany,Berlin,2021-08-29
+80,C0080,Velen Cycles,Brand OEM,Austria,Graz,2019-05-28
+81,C0081,Toren Cycles,Brand OEM,United Kingdom,Bristol,2017-11-04
+82,C0082,Venix Bike Shop,Dealer,Italy,Verona,2017-07-07
+83,C0083,Lagoex Cycle Store,Dealer,Germany,Munich,2024-10-16
+84,C0084,Oster Bike Shop,Dealer,United States,Denver,2017-06-12
+85,C0085,Ardon Bike Shop,Dealer,Germany,Stuttgart,2017-10-02
+86,C0086,Kaio Bike Works,Brand OEM,Germany,Munich,2021-03-29
+87,C0087,Velix E-Mobility,Brand OEM,United Kingdom,Bristol,2021-07-13
+88,C0088,Trenus Rad & Co,Dealer,France,Paris,2024-02-06
+89,C0089,Noron Cycle Store,Dealer,Germany,Stuttgart,2024-07-20
+90,C0090,Venen Parts Distribution,Distributor,Germany,Hamburg,2019-07-09
+91,C0091,Ketton E-Mobility,Brand OEM,Taiwan,Taichung,2020-01-24
+92,C0092,Rioex Bike Works,Brand OEM,United States,Denver,2017-05-12
+93,C0093,Falix Cycles,Brand OEM,Germany,Stuttgart,2023-01-06
+94,C0094,Venia Cycles,Brand OEM,Italy,Verona,2019-06-11
+95,C0095,Sudan Trading,Distributor,Netherlands,Eindhoven,2023-08-12
+96,C0096,Rioer Parts Distribution,Distributor,Netherlands,Amsterdam,2022-12-27
+97,C0097,Trener Bikes,Brand OEM,France,Lille,2024-06-09
+98,C0098,Soler Bikes,Brand OEM,France,Lyon,2023-10-11
+99,C0099,Kaion Rad & Co,Dealer,United Kingdom,London,2016-12-01
+100,C0100,Sudix Cycle Store,Dealer,Portugal,Porto,2023-12-24
+101,C0101,Radex Trading,Distributor,Netherlands,Amsterdam,2017-03-14
+102,C0102,Lagoix Bikes,Brand OEM,Netherlands,Utrecht,2024-01-04
+103,C0103,Ostix Cycle Store,Dealer,Italy,Verona,2023-10-12
+104,C0104,Coron E-Mobility,Brand OEM,Spain,Barcelona,2020-11-07
+105,C0105,Kaiia Rad & Co,Dealer,Germany,Berlin,2018-03-26
+106,C0106,Alpix Trading,Distributor,Portugal,Porto,2019-05-28
+107,C0107,Holus Trading,Distributor,Netherlands,Eindhoven,2024-03-17
+108,C0108,Wendon Parts Distribution,Distributor,Germany,Munich,2018-10-11
+109,C0109,Rado Rad & Co,Dealer,Germany,Cologne,2022-03-28
+110,C0110,Montan Cycle Store,Dealer,United States,Austin,2024-02-08
+111,C0111,Lunen Cycle Store,Dealer,Germany,Cologne,2016-12-01
+112,C0112,Vela Parts Distribution,Distributor,United States,Austin,2021-04-14
+113,C0113,Toren Cycle Store,Dealer,United States,Denver,2022-01-03
+114,C0114,Norer Cycle Store,Dealer,France,Paris,2021-12-24
+115,C0115,Noran Cycle Store,Dealer,Italy,Verona,2024-03-20
+116,C0116,Noron Bike Shop,Dealer,Austria,Vienna,2019-01-29
+117,C0117,Holus Bike Shop,Dealer,Portugal,Porto,2020-07-13
+118,C0118,Bria Cycle Store,Dealer,Germany,Hamburg,2019-02-21
+119,C0119,Wenda E-Mobility,Brand OEM,Germany,Cologne,2023-04-24
+120,C0120,Berer Bike Shop,Dealer,Germany,Cologne,2022-10-04
+121,C0121,Lagoix Rad & Co,Dealer,Portugal,Porto,2024-02-19
+122,C0122,Noran E-Mobility,Brand OEM,Germany,Hamburg,2021-10-06
+123,C0123,Hola Bike Works,Brand OEM,Spain,Valencia,2020-09-10
+124,C0124,Veno Bike Shop,Dealer,United States,Portland,2021-10-16
+125,C0125,Holo Cycle Store,Dealer,Taiwan,Taichung,2018-05-11
+126,C0126,Wenda Cycle Supply,Distributor,Portugal,Lisbon,2019-01-05
+127,C0127,Noran Rad & Co,Dealer,Germany,Stuttgart,2018-04-21
+128,C0128,Marix Rad & Co,Dealer,United Kingdom,Bristol,2023-05-25
+129,C0129,Lunix Cycle Store,Dealer,Japan,Osaka,2022-08-23
+130,C0130,Kaio Trading,Distributor,Portugal,Lisbon,2021-07-11
+131,C0131,Kaia Cycle Store,Dealer,Belgium,Antwerp,2022-02-05
+132,C0132,Maran Bike Shop,Dealer,Netherlands,Amsterdam,2020-09-14
+133,C0133,Lunia Bike Shop,Dealer,Taiwan,Taipei,2024-03-21
+134,C0134,Maria Cycle Supply,Distributor,France,Lyon,2017-07-14
+135,C0135,Noro Trading,Distributor,Taiwan,Taipei,2023-08-02
+136,C0136,Solex Bike Shop,Dealer,Belgium,Antwerp,2022-05-31
+137,C0137,Briex Bike Works,Brand OEM,Netherlands,Eindhoven,2020-02-07
+138,C0138,Soler Cycle Store,Dealer,Australia,Melbourne,2018-08-04
+139,C0139,Alpo Cycle Store,Dealer,Italy,Turin,2021-11-25
+140,C0140,Lagoix Cycles,Brand OEM,Germany,Cologne,2018-06-04
+141,C0141,Falex Rad & Co,Dealer,Portugal,Porto,2018-06-07
+142,C0142,Toria Rad & Co,Dealer,Portugal,Porto,2024-04-24
+143,C0143,Solia Bike Shop,Dealer,United Kingdom,Leeds,2018-10-22
+144,C0144,Toron Rad & Co,Dealer,Spain,Valencia,2017-05-20
+145,C0145,Venon Rad & Co,Dealer,Germany,Stuttgart,2021-01-28
+146,C0146,Kettan Cycle Store,Dealer,Italy,Turin,2016-11-20
+147,C0147,Brion Bike Shop,Dealer,Germany,Berlin,2024-09-18
+148,C0148,Holon Bike Works,Brand OEM,France,Paris,2024-08-08
+149,C0149,Corer Cycle Store,Dealer,Germany,Munich,2019-08-12
+150,C0150,Holan Trading,Distributor,United Kingdom,London,2022-09-02
+151,C0151,Falo Cycle Store,Dealer,Portugal,Lisbon,2021-12-11
+152,C0152,Wendia Bikes,Brand OEM,Germany,Berlin,2022-07-12
+153,C0153,Wenda Trading,Distributor,Netherlands,Utrecht,2022-05-08
+154,C0154,Falen Rad & Co,Dealer,Germany,Munich,2016-12-14
+155,C0155,Brius Cycle Store,Dealer,United States,Austin,2023-07-20
+156,C0156,Toron Bikes,Brand OEM,Germany,Stuttgart,2018-06-26
+157,C0157,Lagoan Parts Distribution,Distributor,United States,Denver,2017-08-24
+158,C0158,Holex Rad & Co,Dealer,Austria,Graz,2019-12-29
+159,C0159,Falo Bikes,Brand OEM,Taiwan,Taichung,2020-02-23
+160,C0160,Holex Cycle Store,Dealer,Portugal,Porto,2023-03-30
+161,C0161,Briex Cycle Store,Dealer,United Kingdom,Leeds,2018-09-03
+162,C0162,Briix Rad & Co,Dealer,Belgium,Ghent,2017-05-17
+163,C0163,Suder Rad & Co,Dealer,United States,Denver,2016-12-15
+164,C0164,Velus Cycle Store,Dealer,Germany,Cologne,2022-01-24
+165,C0165,Lagoan Bikes,Brand OEM,Australia,Melbourne,2021-09-25
+166,C0166,Toren Bike Shop,Dealer,Netherlands,Amsterdam,2018-08-05
+167,C0167,Wenden Bike Shop,Dealer,Italy,Turin,2019-01-16
+168,C0168,Briix Bike Shop,Dealer,United States,Austin,2020-01-16
+169,C0169,Treno Cycle Supply,Distributor,Netherlands,Eindhoven,2023-09-12
+170,C0170,Luner Trading,Distributor,Netherlands,Amsterdam,2022-09-01
+171,C0171,Kaian Bike Shop,Dealer,Germany,Hamburg,2024-06-07
+172,C0172,Wendix Cycle Store,Dealer,Austria,Vienna,2017-03-09
+173,C0173,Ostix Bike Shop,Dealer,Germany,Munich,2018-01-21
+174,C0174,Brius Cycle Supply,Distributor,Germany,Stuttgart,2019-12-08
+175,C0175,Montus Bike Shop,Dealer,Germany,Hamburg,2017-09-02
+176,C0176,Rioen Bike Shop,Dealer,United States,Portland,2018-12-25
+177,C0177,Torix Trading,Distributor,France,Lille,2021-11-05
+178,C0178,Beria Cycle Supply,Distributor,United Kingdom,Leeds,2018-09-07
+179,C0179,Ketta Bike Shop,Dealer,Portugal,Porto,2020-03-13
+180,C0180,Corer Bikes,Brand OEM,United Kingdom,Bristol,2018-05-04

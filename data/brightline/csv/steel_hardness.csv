@@ -1,0 +1,312 @@
+receipt_id,supplier,received_date,hardness_hb
+575,Lusosteel,2026-01-01,220.5
+424,Lusosteel,2026-01-03,209.3
+470,Lusosteel,2026-01-03,211.4
+290,Iberia Fasteners,2026-01-04,
+635,Rheinland Strip,2026-01-04,217.2
+531,Rheinland Strip,2026-01-05,223.2
+576,Kanto Forging,2026-01-06,
+600,Nordic Steel Service,2026-01-08,219.4
+49,Formosa Alloy,2026-01-10,
+133,Lusosteel,2026-01-10,214.8
+458,Nordic Steel Service,2026-01-10,223.2
+381,Iberia Fasteners,2026-01-13,
+254,Kanto Forging,2026-01-15,
+107,Kanto Forging,2026-01-16,
+266,Rheinland Strip,2026-01-16,218.8
+354,Rheinland Strip,2026-01-18,215.8
+456,Nordic Steel Service,2026-01-19,224.9
+511,Rheinland Strip,2026-01-20,225.7
+38,Kanto Forging,2026-01-21,
+176,Rheinland Strip,2026-01-21,219.6
+568,Kanto Forging,2026-01-22,
+319,Kanto Forging,2026-01-23,
+271,Lusosteel,2026-01-26,219.7
+527,Iberia Fasteners,2026-01-27,
+601,Nordic Steel Service,2026-01-30,217.6
+480,Lusosteel,2026-01-31,215.7
+78,Rheinland Strip,2026-02-01,221.1
+632,Nordic Steel Service,2026-02-01,226.4
+564,Iberia Fasteners,2026-02-05,
+114,Iberia Fasteners,2026-02-06,
+52,Iberia Fasteners,2026-02-07,
+590,Lusosteel,2026-02-07,220.8
+201,Lusosteel,2026-02-08,215.1
+447,Rheinland Strip,2026-02-08,220.6
+639,Kanto Forging,2026-02-09,
+523,Nordic Steel Service,2026-02-10,217.9
+363,Nordic Steel Service,2026-02-11,219.6
+410,Rheinland Strip,2026-02-13,222.1
+483,Iberia Fasteners,2026-02-13,
+143,Nordic Steel Service,2026-02-14,224.1
+625,Iberia Fasteners,2026-02-15,
+537,Nordic Steel Service,2026-02-16,209.6
+6,Iberia Fasteners,2026-02-17,
+206,Nordic Steel Service,2026-02-18,219.3
+314,Lusosteel,2026-02-20,219.5
+552,Iberia Fasteners,2026-02-21,
+281,Kanto Forging,2026-02-22,
+551,Formosa Alloy,2026-02-22,
+377,Formosa Alloy,2026-02-24,
+287,Iberia Fasteners,2026-02-27,
+352,Formosa Alloy,2026-02-28,
+356,Kanto Forging,2026-03-02,
+60,Nordic Steel Service,2026-03-03,223.4
+280,Iberia Fasteners,2026-03-03,
+520,Nordic Steel Service,2026-03-03,223.3
+530,Rheinland Strip,2026-03-03,210.1
+477,Lusosteel,2026-03-06,218.9
+612,Rheinland Strip,2026-03-06,219.9
+44,Kanto Forging,2026-03-07,
+9,Lusosteel,2026-03-09,214.6
+421,Formosa Alloy,2026-03-09,
+259,Kanto Forging,2026-03-11,
+227,Kanto Forging,2026-03-12,
+194,Formosa Alloy,2026-03-13,
+328,Kanto Forging,2026-03-14,
+558,Formosa Alloy,2026-03-14,
+34,Formosa Alloy,2026-03-15,
+229,Rheinland Strip,2026-03-15,220.0
+123,Iberia Fasteners,2026-03-16,
+179,Iberia Fasteners,2026-03-16,
+405,Iberia Fasteners,2026-03-17,
+109,Nordic Steel Service,2026-03-18,222.5
+506,Nordic Steel Service,2026-03-19,222.1
+161,Lusosteel,2026-03-20,203.2
+272,Kanto Forging,2026-03-20,
+127,Iberia Fasteners,2026-03-21,
+164,Kanto Forging,2026-03-21,
+396,Lusosteel,2026-03-21,212.5
+173,Formosa Alloy,2026-03-22,
+569,Formosa Alloy,2026-03-23,
+242,Rheinland Strip,2026-03-24,205.7
+56,Nordic Steel Service,2026-03-25,219.3
+187,Nordic Steel Service,2026-03-25,224.5
+101,Nordic Steel Service,2026-03-26,212.2
+195,Iberia Fasteners,2026-03-26,
+348,Kanto Forging,2026-03-26,
+578,Lusosteel,2026-03-26,214.8
+546,Formosa Alloy,2026-03-28,
+217,Lusosteel,2026-03-31,210.9
+479,Rheinland Strip,2026-03-31,229.2
+549,Nordic Steel Service,2026-03-31,224.1
+8,Rheinland Strip,2026-04-03,217.5
+243,Formosa Alloy,2026-04-03,
+248,Kanto Forging,2026-04-03,
+622,Kanto Forging,2026-04-03,
+142,Iberia Fasteners,2026-04-04,
+399,Iberia Fasteners,2026-04-06,
+163,Rheinland Strip,2026-04-08,222.2
+629,Nordic Steel Service,2026-04-08,219.1
+151,Lusosteel,2026-04-09,210.7
+202,Lusosteel,2026-04-09,205.4
+391,Rheinland Strip,2026-04-10,216.0
+393,Rheinland Strip,2026-04-10,222.1
+336,Kanto Forging,2026-04-12,
+196,Lusosteel,2026-04-13,207.3
+265,Iberia Fasteners,2026-04-13,
+174,Iberia Fasteners,2026-04-14,
+144,Nordic Steel Service,2026-04-17,224.5
+108,Formosa Alloy,2026-04-18,
+373,Iberia Fasteners,2026-04-18,
+323,Nordic Steel Service,2026-04-23,223.9
+180,Lusosteel,2026-04-24,203.2
+517,Lusosteel,2026-04-24,213.1
+269,Nordic Steel Service,2026-04-26,213.3
+181,Nordic Steel Service,2026-04-27,225.9
+134,Formosa Alloy,2026-04-29,
+533,Rheinland Strip,2026-04-29,215.4
+340,Lusosteel,2026-04-30,210.8
+295,Formosa Alloy,2026-05-02,
+434,Kanto Forging,2026-05-02,
+29,Lusosteel,2026-05-03,214.2
+372,Iberia Fasteners,2026-05-03,
+559,Lusosteel,2026-05-03,211.3
+191,Lusosteel,2026-05-06,211.4
+426,Iberia Fasteners,2026-05-06,
+423,Formosa Alloy,2026-05-07,
+54,Formosa Alloy,2026-05-08,
+166,Nordic Steel Service,2026-05-08,224.6
+417,Formosa Alloy,2026-05-14,
+113,Lusosteel,2026-05-15,222.5
+39,Kanto Forging,2026-05-16,
+234,Nordic Steel Service,2026-05-16,223.9
+502,Lusosteel,2026-05-18,212.5
+15,Lusosteel,2026-05-21,214.9
+495,Kanto Forging,2026-05-21,
+524,Rheinland Strip,2026-05-22,220.3
+105,Lusosteel,2026-05-23,227.1
+462,Formosa Alloy,2026-05-24,
+81,Rheinland Strip,2026-05-27,220.5
+292,Kanto Forging,2026-05-28,
+618,Lusosteel,2026-05-28,212.1
+119,Formosa Alloy,2026-05-29,
+433,Formosa Alloy,2026-05-30,
+208,Kanto Forging,2026-06-02,
+239,Formosa Alloy,2026-06-04,
+236,Nordic Steel Service,2026-06-05,222.5
+595,Lusosteel,2026-06-08,218.8
+557,Kanto Forging,2026-06-09,
+392,Formosa Alloy,2026-06-10,
+278,Formosa Alloy,2026-06-12,
+115,Kanto Forging,2026-06-13,
+297,Lusosteel,2026-06-13,203.7
+379,Formosa Alloy,2026-06-13,
+584,Kanto Forging,2026-06-13,
+596,Iberia Fasteners,2026-06-17,
+122,Nordic Steel Service,2026-06-18,221.6
+620,Formosa Alloy,2026-06-18,
+7,Rheinland Strip,2026-06-19,220.7
+86,Iberia Fasteners,2026-06-19,
+205,Rheinland Strip,2026-06-19,221.1
+224,Rheinland Strip,2026-06-20,223.7
+89,Formosa Alloy,2026-06-21,
+602,Lusosteel,2026-06-21,216.8
+79,Nordic Steel Service,2026-06-22,228.1
+312,Kanto Forging,2026-06-22,
+425,Iberia Fasteners,2026-06-22,
+521,Rheinland Strip,2026-06-22,217.4
+32,Rheinland Strip,2026-06-26,220.7
+111,Iberia Fasteners,2026-06-26,
+566,Rheinland Strip,2026-06-27,219.6
+98,Kanto Forging,2026-06-28,
+440,Lusosteel,2026-06-28,215.9
+82,Iberia Fasteners,2026-06-30,
+432,Nordic Steel Service,2026-06-30,218.7
+28,Lusosteel,2026-07-01,217.7
+408,Lusosteel,2026-07-02,225.8
+428,Nordic Steel Service,2026-07-03,220.5
+207,Kanto Forging,2026-07-04,
+461,Lusosteel,2026-07-04,219.8
+463,Rheinland Strip,2026-07-04,222.3
+88,Formosa Alloy,2026-07-05,
+255,Formosa Alloy,2026-07-07,
+268,Kanto Forging,2026-07-07,
+427,Formosa Alloy,2026-07-08,
+454,Rheinland Strip,2026-07-08,221.4
+341,Iberia Fasteners,2026-07-10,
+452,Nordic Steel Service,2026-07-10,214.6
+631,Formosa Alloy,2026-07-10,
+158,Rheinland Strip,2026-07-11,220.7
+212,Lusosteel,2026-07-11,215.3
+215,Lusosteel,2026-07-11,216.0
+339,Lusosteel,2026-07-11,217.0
+167,Nordic Steel Service,2026-07-14,222.0
+136,Rheinland Strip,2026-07-17,215.9
+320,Nordic Steel Service,2026-07-18,223.0
+291,Lusosteel,2026-07-19,206.8
+464,Kanto Forging,2026-07-19,
+331,Iberia Fasteners,2026-07-20,
+231,Lusosteel,2026-07-21,217.1
+367,Rheinland Strip,2026-07-23,212.6
+246,Formosa Alloy,2026-07-25,
+279,Rheinland Strip,2026-07-26,217.6
+244,Lusosteel,2026-07-28,215.7
+539,Formosa Alloy,2026-07-29,
+140,Nordic Steel Service,2026-07-31,220.8
+117,Formosa Alloy,2026-08-03,
+550,Nordic Steel Service,2026-08-04,220.8
+591,Iberia Fasteners,2026-08-04,
+585,Nordic Steel Service,2026-08-05,220.5
+198,Rheinland Strip,2026-08-07,214.2
+12,Lusosteel,2026-08-12,219.1
+2,Rheinland Strip,2026-08-14,225.4
+172,Iberia Fasteners,2026-08-15,
+306,Nordic Steel Service,2026-08-15,213.4
+540,Iberia Fasteners,2026-08-16,
+394,Rheinland Strip,2026-08-17,217.4
+445,Lusosteel,2026-08-19,207.2
+132,Lusosteel,2026-08-20,222.4
+296,Iberia Fasteners,2026-08-20,
+486,Nordic Steel Service,2026-08-21,225.4
+41,Formosa Alloy,2026-08-22,
+241,Formosa Alloy,2026-08-22,
+387,Iberia Fasteners,2026-08-23,
+473,Nordic Steel Service,2026-08-25,226.0
+412,Nordic Steel Service,2026-08-26,222.4
+442,Formosa Alloy,2026-08-26,
+57,Nordic Steel Service,2026-08-27,218.6
+599,Kanto Forging,2026-08-28,
+365,Rheinland Strip,2026-08-29,217.5
+141,Iberia Fasteners,2026-08-30,
+30,Lusosteel,2026-08-31,221.5
+388,Nordic Steel Service,2026-09-01,226.4
+385,Nordic Steel Service,2026-09-03,219.9
+536,Lusosteel,2026-09-03,223.2
+401,Formosa Alloy,2026-09-04,
+335,Formosa Alloy,2026-09-07,
+406,Rheinland Strip,2026-09-08,214.1
+586,Formosa Alloy,2026-09-08,
+129,Rheinland Strip,2026-09-09,209.6
+171,Lusosteel,2026-09-10,219.9
+347,Rheinland Strip,2026-09-10,218.5
+519,Lusosteel,2026-09-11,209.1
+193,Rheinland Strip,2026-09-12,218.9
+42,Rheinland Strip,2026-09-13,223.4
+200,Iberia Fasteners,2026-09-14,
+245,Formosa Alloy,2026-09-14,
+247,Kanto Forging,2026-09-14,
+342,Lusosteel,2026-09-16,215.7
+76,Iberia Fasteners,2026-09-17,
+512,Rheinland Strip,2026-09-18,207.3
+55,Formosa Alloy,2026-09-19,
+294,Nordic Steel Service,2026-09-20,220.7
+333,Iberia Fasteners,2026-09-21,
+488,Lusosteel,2026-09-21,216.5
+514,Iberia Fasteners,2026-09-21,
+130,Iberia Fasteners,2026-09-23,
+135,Iberia Fasteners,2026-09-24,
+73,Formosa Alloy,2026-09-26,
+418,Iberia Fasteners,2026-09-27,
+124,Formosa Alloy,2026-09-28,
+228,Lusosteel,2026-10-03,214.5
+518,Formosa Alloy,2026-10-03,
+450,Lusosteel,2026-10-05,209.2
+467,Kanto Forging,2026-10-05,
+554,Rheinland Strip,2026-10-05,215.1
+102,Lusosteel,2026-10-06,211.7
+386,Lusosteel,2026-10-06,215.7
+621,Nordic Steel Service,2026-10-07,217.5
+535,Rheinland Strip,2026-10-10,204.4
+327,Formosa Alloy,2026-10-11,
+285,Formosa Alloy,2026-10-12,
+532,Nordic Steel Service,2026-10-12,214.4
+219,Formosa Alloy,2026-10-13,
+33,Rheinland Strip,2026-10-14,215.8
+69,Kanto Forging,2026-10-16,
+489,Kanto Forging,2026-10-16,
+110,Lusosteel,2026-10-17,209.8
+149,Kanto Forging,2026-10-19,
+168,Kanto Forging,2026-10-19,
+293,Nordic Steel Service,2026-10-20,228.8
+153,Formosa Alloy,2026-10-21,
+616,Nordic Steel Service,2026-10-26,227.4
+31,Iberia Fasteners,2026-10-27,
+256,Nordic Steel Service,2026-10-27,217.7
+213,Lusosteel,2026-10-29,215.4
+469,Lusosteel,2026-10-29,207.1
+466,Kanto Forging,2026-10-31,
+25,Lusosteel,2026-11-01,214.9
+302,Formosa Alloy,2026-11-01,
+313,Nordic Steel Service,2026-11-01,217.3
+203,Nordic Steel Service,2026-11-02,220.8
+66,Formosa Alloy,2026-11-06,
+361,Rheinland Strip,2026-11-08,223.7
+317,Iberia Fasteners,2026-11-09,
+184,Formosa Alloy,2026-11-11,
+605,Formosa Alloy,2026-11-12,
+491,Nordic Steel Service,2026-11-13,219.9
+582,Nordic Steel Service,2026-11-14,225.9
+431,Formosa Alloy,2026-11-15,
+555,Nordic Steel Service,2026-11-18,222.1
+513,Formosa Alloy,2026-11-19,
+472,Lusosteel,2026-11-21,214.5
+449,Iberia Fasteners,2026-11-22,
+619,Kanto Forging,2026-11-22,
+93,Nordic Steel Service,2026-11-23,230.0
+369,Formosa Alloy,2026-11-23,
+609,Iberia Fasteners,2026-11-24,
+326,Rheinland Strip,2026-11-25,218.7
+330,Nordic Steel Service,2026-11-25,223.1
+349,Formosa Alloy,2026-11-25,
+389,Kanto Forging,2026-11-25,

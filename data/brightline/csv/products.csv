@@ -1,0 +1,25 @@
+product_id,sku,name,category,family,size,unit_cost,list_price,plant_id
+101,BR-DISC-140,Brake disc 140 mm,Brake discs,BR-DISC,140,8.71,15.73,1
+102,BR-DISC-160,Brake disc 160 mm,Brake discs,BR-DISC,160,9.69,16.46,1
+103,BR-DISC-180,Brake disc 180 mm,Brake discs,BR-DISC,180,10.29,19.2,1
+104,BR-DISC-203,Brake disc 203 mm,Brake discs,BR-DISC,203,11.61,18.82,1
+105,BR-DISC-220,Brake disc 220 mm,Brake discs,BR-DISC,220,12.06,20.13,1
+106,HUB-F-100,Front hub 100 mm,Hubs,HUB-F,100,25.12,48.18,2
+107,HUB-F-110,Front hub 110 mm,Hubs,HUB-F,110,26.27,48.63,2
+108,HUB-R-135,Rear hub 135 mm,Hubs,HUB-R,135,31.05,58.39,2
+109,HUB-R-142,Rear hub 142 mm,Hubs,HUB-R,142,33.31,56.14,2
+110,HUB-R-148,Rear hub 148 mm,Hubs,HUB-R,148,35.16,57.68,2
+111,CRK-165,Crank arm set 165 mm,Cranks,CRK,165,38.1,65.62,1
+112,CRK-170,Crank arm set 170 mm,Cranks,CRK,170,41.71,64.86,1
+113,CRK-175,Crank arm set 175 mm,Cranks,CRK,175,43.85,74.37,1
+114,CHR-32,Chainring 32T,Chainrings,CHR,32,10.66,19.06,2
+115,CHR-34,Chainring 34T,Chainrings,CHR,34,11.8,19.71,2
+116,CHR-36,Chainring 36T,Chainrings,CHR,36,12.39,23.54,2
+117,CHR-38,Chainring 38T,Chainrings,CHR,38,14.05,25.19,2
+118,CHR-42,Chainring 42T,Chainrings,CHR,42,14.3,27.58,2
+119,EB-BRK-1,E-bike motor bracket type 1,E-bike brackets,EB-BRK,1,17.11,29.48,1
+120,EB-BRK-2,E-bike motor bracket type 2,E-bike brackets,EB-BRK,2,19.1,32.04,1
+121,EB-BRK-3,E-bike motor bracket type 3,E-bike brackets,EB-BRK,3,20.11,33.69,1
+122,SPK-KIT-26,Spoke kit 26 inch,Spoke kits,SPK-KIT,26,13.67,25.02,2
+123,SPK-KIT-28,Spoke kit 28 inch,Spoke kits,SPK-KIT,28,14.71,25.7,2
+124,SPK-KIT-29,Spoke kit 29 inch,Spoke kits,SPK-KIT,29,16.37,26.61,2
