@@ -49,6 +49,11 @@
 
 - [Free Excel templates for quality engineers](https://omar-koryakin.github.io/templates.html): PFMEA with RPN, Gage R&R (AIAG average and range), I-MR control chart, Cp/Cpk/Pp/Ppk, Pareto, 8D report with 5 Why. No macros.
 
+## Quality engineering reference
+
+- [Quality engineering glossary](https://omar-koryakin.github.io/glossary.html): 65 terms in plain words (Cpk, Gage R&R, ndc, FMEA, RPN, 8D, PPAP, OEE, GD&T, TUR).
+- [Quality engineer interview questions](https://omar-koryakin.github.io/quality-engineer-interview-questions.html): 28 questions with model answers from a quality manager.
+
 ## Free learning material (GitHub)
 
 - [50 data analyst practice labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs): SQL, pandas, statistics, A/B tests and reporting, with solutions.
