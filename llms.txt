@@ -53,6 +53,7 @@
 
 - [Quality engineering glossary](https://omar-koryakin.github.io/glossary.html): 65 terms in plain words (Cpk, Gage R&R, ndc, FMEA, RPN, 8D, PPAP, OEE, GD&T, TUR).
 - [Quality engineer interview questions](https://omar-koryakin.github.io/quality-engineer-interview-questions.html): 28 questions with model answers from a quality manager.
+- [Which control chart should I use?](https://omar-koryakin.github.io/which-control-chart.html): picks I-MR, X-bar R, X-bar S, p, np, c or u from three questions.
 
 ## Free learning material (GitHub)
 
