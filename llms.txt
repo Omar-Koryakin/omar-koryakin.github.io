@@ -26,6 +26,16 @@
 - [Credit card payoff calculator](https://omar-koryakin.github.io/tools/credit-card-payoff-calculator.html): Credit card payoff calculator.
 - [Savings goal calculator](https://omar-koryakin.github.io/tools/savings-goal-calculator.html): Savings goal calculator.
 - [Engineering unit converter](https://omar-koryakin.github.io/tools/engineering-unit-converter.html): Engineering unit converter.
+- [Six Sigma calculator](https://omar-koryakin.github.io/tools/sigma-level-calculator.html): Six Sigma calculator.
+- [Two-sample t-test calculator](https://omar-koryakin.github.io/tools/t-test-calculator.html): Two-sample t-test calculator.
+- [Confidence interval calculator for a mean](https://omar-koryakin.github.io/tools/confidence-interval-calculator.html): Confidence interval calculator for a mean.
+- [Linear regression and correlation calculator](https://omar-koryakin.github.io/tools/linear-regression-calculator.html): Linear regression calculator.
+- [CAGR calculator](https://omar-koryakin.github.io/tools/cagr-calculator.html): CAGR calculator.
+- [NPV and IRR calculator](https://omar-koryakin.github.io/tools/npv-irr-calculator.html): NPV and IRR calculator.
+- [ROI calculator](https://omar-koryakin.github.io/tools/roi-calculator.html): ROI calculator.
+- [Inflation calculator](https://omar-koryakin.github.io/tools/inflation-calculator.html): Inflation calculator.
+- [JSON to CSV converter](https://omar-koryakin.github.io/tools/json-to-csv-converter.html): JSON to CSV converter.
+- [CSV to SQL converter](https://omar-koryakin.github.io/tools/csv-to-sql-converter.html): CSV to SQL converter.
 
 ## Free learning material (GitHub)
 
