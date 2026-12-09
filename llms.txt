@@ -36,6 +36,14 @@
 - [Inflation calculator](https://omar-koryakin.github.io/tools/inflation-calculator.html): Inflation calculator.
 - [JSON to CSV converter](https://omar-koryakin.github.io/tools/json-to-csv-converter.html): JSON to CSV converter.
 - [CSV to SQL converter](https://omar-koryakin.github.io/tools/csv-to-sql-converter.html): CSV to SQL converter.
+- [Gage R&R calculator](https://omar-koryakin.github.io/tools/gage-rr-calculator.html): Gage R&R calculator using the ANOVA method.
+- [FMEA RPN calculator](https://omar-koryakin.github.io/tools/fmea-rpn-calculator.html): FMEA calculator.
+- [Pareto chart maker](https://omar-koryakin.github.io/tools/pareto-chart-maker.html): Pareto chart maker.
+- [Measurement uncertainty budget calculator](https://omar-koryakin.github.io/tools/measurement-uncertainty-calculator.html): Measurement uncertainty calculator.
+- [Thermal expansion calculator](https://omar-koryakin.github.io/tools/thermal-expansion-calculator.html): Linear thermal expansion calculator.
+- [Bolt torque calculator](https://omar-koryakin.github.io/tools/bolt-torque-calculator.html): Bolt torque calculator.
+- [Takt time calculator](https://omar-koryakin.github.io/tools/takt-time-calculator.html): Takt time calculator.
+- [Rolled throughput yield](https://omar-koryakin.github.io/tools/rolled-throughput-yield-calculator.html): Rolled throughput yield calculator.
 
 ## Free learning material (GitHub)
 

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gage R&amp;R Calculator (ANOVA Method): %GRR and ndc</title><meta name="description" content="Free Gage R&amp;R calculator using the ANOVA method: paste operator, part and measurement to get repeatability, reproducibility, %GRR of study variation and the number of distinct categories."><link rel="canonical" href="https://omar-koryakin.github.io/tools/gage-rr-calculator.html">
+<meta property="og:title" content="Gage R&amp;R Calculator (ANOVA Method): %GRR and ndc"><meta property="og:description" content="Free Gage R&amp;R calculator using the ANOVA method: paste operator, part and measurement to get repeatability, reproducibility, %GRR of study variation and the number of distinct categories."><meta property="og:url" content="https://omar-koryakin.github.io/tools/gage-rr-calculator.html">
+<meta property="og:image" content="https://omar-koryakin.github.io/img/card-tools.png"><meta property="og:type" content="website"><meta name="author" content="Omar Koryakin">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../img/omar-koryakin.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://omar-koryakin.github.io/#omar", "name": "Omar Koryakin", "url": "https://omar-koryakin.github.io/", "image": "https://omar-koryakin.github.io/img/omar-koryakin.jpg", "jobTitle": "Quality manager, engineer and online instructor", "description": "Quality manager and engineer in Taiwan who has taught almost 40,000 learners online since 2021: data analysis, SQL, Python, AI agents, GD&T, metrology, SOLIDWORKS, maths and money.", "address": {"@type": "PostalAddress", "addressCountry": "TW"}, "knowsAbout": ["Data analysis", "SQL", "Python", "Power BI", "Statistics", "AI agents", "GD&T", "Metrology", "Process capability", "SOLIDWORKS", "Quality management", "Calculus", "Accounting", "Personal finance"], "sameAs": ["https://www.udemy.com/user/omarkoryakin/", "https://www.youtube.com/@OmarKoryakin", "https://www.linkedin.com/in/omarkoryakin/", "https://github.com/Omar-Koryakin"]}, {"@type": "WebApplication", "name": "Gage R&R calculator (ANOVA method)", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": "https://omar-koryakin.github.io/#omar"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good Gage R&R result?", "acceptedAnswer": {"@type": "Answer", "text": "Under 10% of study variation is good. 10 to 30% may be acceptable depending on the use and cost. Over 30% is not acceptable (AIAG MSA guidance)."}}, {"@type": "Question", "name": "How many parts, operators and trials?", "acceptedAnswer": {"@type": "Answer", "text": "The usual study is 10 parts, 3 operators and 2 or 3 trials. Pick parts that cover the real process range, or %GRR looks worse than it is."}}, {"@type": "Question", "name": "%GRR of study variation or of tolerance?", "acceptedAnswer": {"@type": "Answer", "text": "Study variation tells you if the gauge can see the process variation (for SPC). %GRR of tolerance (6 × σ GRR ÷ tolerance) tells you if it can sort parts against the spec. Report the one that matches the use."}}, {"@type": "Question", "name": "ANOVA or average and range method?", "acceptedAnswer": {"@type": "Answer", "text": "ANOVA is more accurate and separates the operator by part interaction. The average and range method is quicker by hand."}}]}]}</script>
+</head><body>
+<header><a class="brand" href="../index.html"><img src="../img/omar-koryakin.jpg" alt="Omar Koryakin" width="36" height="36">Omar Koryakin</a>
+<nav><a href="../tools/index.html">Free tools</a><a href="../free-learning.html">Free learning</a><a href="../learning-paths.html">Paths</a><a href="../courses.html">Courses</a><a href="../about.html">About</a></nav></header>
+<main><h1>Gage R&amp;R calculator (ANOVA method)</h1><div class="answer"><b>Short answer:</b> Gage R&R tells you how much of the variation you see comes from the measurement system itself. Under 10% of the study variation is good, 10 to 30% may be acceptable for some uses, over 30% means the gauge cannot tell good parts from bad. The number of distinct categories (ndc) should be 5 or more.</div>
+<div class="tool"><h2 style="margin-top:0">Calculate</h2><label for="d">Measurements: operator part value (one per line)</label><textarea id="d" data-k="d">A 1 10.05
+A 1 10.07
+A 2 9.84
+A 2 9.86
+A 3 10.21
+A 3 10.19
+A 4 9.97
+A 4 9.99
+A 5 10.12
+A 5 10.1
+A 6 9.9
+A 6 9.88
+A 7 10.03
+A 7 10.05
+A 8 10.16
+A 8 10.18
+A 9 9.94
+A 9 9.92
+A 10 10.08
+A 10 10.09
+B 1 10.08
+B 1 10.06
+B 2 9.87
+B 2 9.89
+B 3 10.22
+B 3 10.24
+B 4 10.0
+B 4 9.98
+B 5 10.13
+B 5 10.15
+B 6 9.91
+B 6 9.93
+B 7 10.06
+B 7 10.04
+B 8 10.19
+B 8 10.17
+B 9 9.95
+B 9 9.97
+B 10 10.11
+B 10 10.09</textarea><button onclick="go()">Calculate</button><div class="result" id="out"></div></div>
+<h2>How it works</h2><ul><li>Two-way ANOVA with interaction: part, operator, part × operator and repeatability.</li><li>Variance components: EV = MS error; interaction = (MS int − MS error) ÷ trials; operator = (MS op − MS int) ÷ (parts × trials); part = (MS part − MS int) ÷ (operators × trials). Negative values are set to 0.</li><li>%GRR = √(GRR ÷ total) × 100, the share of study variation (standard deviations, not variances).</li><li>ndc = 1.41 × σ part ÷ σ GRR, rounded down.</li><li>This page keeps the interaction term. Some software pools it into repeatability when its p-value is above 0.25, which can change the result slightly.</li></ul><h2>Worked example</h2><p>Two inspectors measure the same 10 shafts twice each (loaded above). Repeatability is 11.8% of study variation, reproducibility 12.2%, so %GRR = 17.0% with ndc = 8. That is in the 10 to 30% band: usable for many jobs, but repeatability and the operator difference are about equal, so tighten the method (fixture, training) before you rely on it for SPC.</p>
+<div class="cta">Learn this properly, step by step: <a href="https://www.udemy.com/course/metrology-for-professionals-precision-in-manufacturing/?referralCode=4A83EEA2304A4C4B6311">Metrology for Professionals: Precision in Manufacturing</a>, <a href="https://www.udemy.com/course/gdt-mastery-geometric-dimensioning-tolerancing/?referralCode=6366457666A4D5135B28">GD&amp;T Mastery: Geometric Dimensioning &amp; Tolerancing</a>, <a href="https://www.udemy.com/course/statistics-probability-from-zero-real-life-examples/?referralCode=B4E03C5D83E52D935283">Statistics &amp; Probability for Data Science &amp; Business</a>.</div>
+<h2>Embed this tool on your site</h2><p>Free for teachers, bloggers and company wikis. Copy this code into your page:</p>
+<textarea readonly onclick="this.select()" style="height:90px">&lt;iframe src=&quot;https://omar-koryakin.github.io/tools/gage-rr-calculator.html&quot; width=&quot;100%&quot; height=&quot;820&quot; style=&quot;border:1px solid #ddd;border-radius:8px&quot; loading=&quot;lazy&quot; title=&quot;Gage R&amp;R calculator (ANOVA method)&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;Free tool by &lt;a href=&quot;https://omar-koryakin.github.io/tools/gage-rr-calculator.html&quot;&gt;Omar Koryakin&lt;/a&gt;&lt;/p&gt;</textarea><section><h2>Questions people ask</h2><h3>What is a good Gage R&amp;R result?</h3><p>Under 10% of study variation is good. 10 to 30% may be acceptable depending on the use and cost. Over 30% is not acceptable (AIAG MSA guidance).</p><h3>How many parts, operators and trials?</h3><p>The usual study is 10 parts, 3 operators and 2 or 3 trials. Pick parts that cover the real process range, or %GRR looks worse than it is.</p><h3>%GRR of study variation or of tolerance?</h3><p>Study variation tells you if the gauge can see the process variation (for SPC). %GRR of tolerance (6 × σ GRR ÷ tolerance) tells you if it can sort parts against the spec. Report the one that matches the use.</p><h3>ANOVA or average and range method?</h3><p>ANOVA is more accurate and separates the operator by part interaction. The average and range method is quicker by hand.</p></section></main>
+<footer><p>Free tools and learning material by <a href="../about.html">Omar Koryakin</a>, quality manager, engineer and online teacher. Last updated December 2026.</p>
+<p><a href="https://www.udemy.com/user/omarkoryakin/">Udemy</a> · <a href="https://www.youtube.com/@OmarKoryakin">YouTube</a> · <a href="https://www.linkedin.com/in/omarkoryakin/">LinkedIn</a> · <a href="https://github.com/Omar-Koryakin">GitHub</a></p></footer>
+<script>
+function nums(s){return String(s).trim()===''?[]:String(s).split(/[\s,;]+/).map(Number).filter(x=>!isNaN(x))}
+function ncdf(z){const t=1/(1+0.2316419*Math.abs(z)),d=0.3989423*Math.exp(-z*z/2);let p=d*t*(0.3193815+t*(-0.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p}
+function big(s){return'<div class=big>'+s+'</div>'}
+function read(){const v={};document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k,raw=el.value;v[k]=(el.dataset.t=='text'||el.tagName=='TEXTAREA')?raw:(raw===''?'':(isNaN(+raw)?raw:+raw))});return v}
+function go(){try{document.getElementById('out').innerHTML=compute(read())}catch(e){document.getElementById('out').innerHTML='<span class=bad>'+e.message+'</span>'}}
+</script><script>
+function lgam(x){const c=[76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,0.1208650973866179e-2,-0.5395239384953e-5];let y=x,t=x+5.5;t-=(x+0.5)*Math.log(t);let s=1.000000000190015;for(const k of c)s+=k/++y;return -t+Math.log(2.5066282746310005*s/x)}
+function betacf(a,b,x){const T=1e-30;let qab=a+b,qap=a+1,qam=a-1,c=1,d=1-qab*x/qap;if(Math.abs(d)<T)d=T;d=1/d;let h=d;for(let m=1;m<=300;m++){const m2=2*m;let aa=m*(b-m)*x/((qam+m2)*(a+m2));d=1+aa*d;if(Math.abs(d)<T)d=T;c=1+aa/c;if(Math.abs(c)<T)c=T;d=1/d;h*=d*c;aa=-(a+m)*(qab+m)*x/((a+m2)*(qap+m2));d=1+aa*d;if(Math.abs(d)<T)d=T;c=1+aa/c;if(Math.abs(c)<T)c=T;d=1/d;const del=d*c;h*=del;if(Math.abs(del-1)<3e-14)break}return h}
+function ibeta(a,b,x){if(x<=0)return 0;if(x>=1)return 1;const bt=Math.exp(lgam(a+b)-lgam(a)-lgam(b)+a*Math.log(x)+b*Math.log(1-x));return x<(a+1)/(a+b+2)?bt*betacf(a,b,x)/a:1-bt*betacf(b,a,1-x)/b}
+function tcdf(t,df){const p=0.5*ibeta(df/2,0.5,df/(df+t*t));return t>0?1-p:p}
+function tinv(p,df){let lo=-1e4,hi=1e4;for(let i=0;i<200;i++){const m=(lo+hi)/2;if(tcdf(m,df)<p)lo=m;else hi=m}return (lo+hi)/2}
+function ninv(p){let lo=-10,hi=10;for(let i=0;i<200;i++){const m=(lo+hi)/2;if(ncdf(m)<p)lo=m;else hi=m}return (lo+hi)/2}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pairs(s){return String(s).trim().split(/\n+/).map(l=>l.split(/[\s,;\t]+/).map(Number)).filter(r=>r.length>=2&&!isNaN(r[0])&&!isNaN(r[1]))}
+</script><script>function compute(v){const rows=String(v.d).trim().split(/\n+/).map(l=>l.trim().split(/[\s,;\t]+/)).filter(r=>r.length>=3&&!isNaN(+r[2]));if(rows.length<8)return'<span class=bad>Paste at least 8 lines: operator part value.</span>';
+const ops=[...new Set(rows.map(r=>r[0]))],parts=[...new Set(rows.map(r=>r[1]))],o=ops.length,p=parts.length;if(o<2||p<2)return'<span class=bad>Need at least 2 operators and 2 parts.</span>';
+const cell={};rows.forEach(r=>{const k=r[0]+'|'+r[1];(cell[k]=cell[k]||[]).push(+r[2])});const cnt=Object.values(cell).map(x=>x.length),rr=cnt[0];
+if(Object.keys(cell).length!=o*p||cnt.some(c=>c!=rr)||rr<2)return'<span class=bad>Every operator must measure every part the same number of times (2 or more).</span>';
+const all=rows.map(r=>+r[2]),gm=all.reduce((a,b)=>a+b)/all.length,mean=x=>x.reduce((a,b)=>a+b)/x.length;
+let sst=0;all.forEach(x=>sst+=(x-gm)**2);let sso=0;ops.forEach(op=>{const m=mean(rows.filter(r=>r[0]==op).map(r=>+r[2]));sso+=p*rr*(m-gm)**2});
+let ssp=0;parts.forEach(pt=>{const m=mean(rows.filter(r=>r[1]==pt).map(r=>+r[2]));ssp+=o*rr*(m-gm)**2});let sse=0;Object.values(cell).forEach(c=>{const m=mean(c);c.forEach(x=>sse+=(x-m)**2)});
+const ssi=sst-sso-ssp-sse,mso=sso/(o-1),msp=ssp/(p-1),msi=ssi/((o-1)*(p-1)),mse=sse/(o*p*(rr-1));
+const ev=mse,vi=Math.max(0,(msi-mse)/rr),vo=Math.max(0,(mso-msi)/(p*rr)),vp=Math.max(0,(msp-msi)/(o*rr)),g=ev+vo+vi,tot=g+vp,pc=x=>(100*Math.sqrt(x/tot)).toFixed(1)+'%';
+const pct=100*Math.sqrt(g/tot),ndc=Math.floor(1.41*Math.sqrt(vp/g)),verdict=pct<10?'<span class=good>Good measurement system</span>':pct<=30?'<span class=warn>Marginal: may be acceptable, depends on the use</span>':'<span class=bad>Not acceptable: improve the gauge or method</span>';
+return big('%GRR '+pct.toFixed(1)+'%')+'<p>'+verdict+'. ndc = '+ndc+(ndc>=5?' (5 or more is good)':' (should be 5 or more)')+'</p><table><tr><th>Source</th><th>Variance</th><th>% study variation</th></tr><tr><td>Repeatability (EV)</td><td>'+ev.toExponential(3)+'</td><td>'+pc(ev)+'</td></tr><tr><td>Reproducibility (AV + interaction)</td><td>'+(vo+vi).toExponential(3)+'</td><td>'+pc(vo+vi)+'</td></tr><tr><td><b>Gage R&R</b></td><td>'+g.toExponential(3)+'</td><td><b>'+pc(g)+'</b></td></tr><tr><td>Part to part</td><td>'+vp.toExponential(3)+'</td><td>'+pc(vp)+'</td></tr></table><p>'+o+' operators, '+p+' parts, '+rr+' trials.</p>'}go();document.querySelectorAll('[data-k]').forEach(el=>el.addEventListener('change',go));</script></body></html>
