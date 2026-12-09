@@ -57,6 +57,7 @@
 - [17 AI agent labs](https://github.com/Omar-Koryakin/ai-agents-python-labs): Python agents with local models, tools, memory and n8n, with solutions.
 - [136 free cheat sheets](https://github.com/Omar-Koryakin/free-cheat-sheets): SQL, pandas, DAX, statistics, calculus, accounting, physics, GD&T and more.
 - [Data analyst roadmap 2027](https://github.com/Omar-Koryakin/data-analyst-roadmap): The order to learn it all, with free practice for every step.
+- [Awesome Quality Engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering): 90 checked free resources: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T.
 
 ## Courses (Udemy)
 
