@@ -19,6 +19,7 @@
 <div class="row"><div><label for="mean">Mean (only without data)</label><input id="mean" type="number" step="any"></div>
 <div><label for="sd">Standard deviation (only without data)</label><input id="sd" type="number" step="any"></div></div>
 <button onclick="calc()">Calculate capability</button><div class="result" id="out"></div></div>
+<p class="note">Prefer Excel? <a href="../templates/cpk-template.xlsx" download>Download the free Cp/Cpk template</a> (no macros, <a href="../templates.html">all templates</a>).</p>
 <h2>How the calculator works</h2>
 <ul><li><b>Cp</b> = (USL − LSL) / 6σ<sub>within</sub>: could the process fit, if it were centred?</li>
 <li><b>Cpk</b> = min(USL − x̄, x̄ − LSL) / 3σ<sub>within</sub>: does it fit where it is now?</li>
