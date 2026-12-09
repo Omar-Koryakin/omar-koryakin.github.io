@@ -25,3 +25,4 @@ table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff}th,td{bo
 code,pre{font-family:Consolas,monospace;background:#eef2f8;border-radius:5px;padding:1px 5px}pre{padding:12px;overflow:auto}
 footer{background:var(--navy);color:#c9d4e5;text-align:center;padding:18px;font-size:.95rem}footer a{color:var(--gold)}
 @media(max-width:600px){h1{font-size:1.6rem}nav a{margin-left:10px}.hero img{width:120px;height:120px}}
+.btn{display:inline-block;background:var(--navy);color:#fff!important;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700}
