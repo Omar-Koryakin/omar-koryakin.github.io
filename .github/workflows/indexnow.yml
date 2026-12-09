@@ -1,0 +1,25 @@
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "templates/**", "sitemap.xml"]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Send the changed pages to IndexNow (Bing, Yandex and others)
+        run: |
+          SITE=https://omar-koryakin.github.io
+          KEY=a9cad578555e46359287bf56386479eb
+          FILES=$(git diff --name-only HEAD~1 HEAD | grep -E '\.(html|xlsx)$' | grep -v '^404' || true)
+          [ -z "$FILES" ] && { echo "nothing to ping"; exit 0; }
+          URLS=$(echo "$FILES" | sed "s#index.html##" | sed "s#^#$SITE/#" | python3 -c 'import sys,json; print(json.dumps([l.strip() for l in sys.stdin if l.strip()][:10000]))')
+          echo "$URLS"
+          curl -sS -o /dev/null -w "IndexNow status %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json" \
+            -d "{\"host\":\"omar-koryakin.github.io\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$URLS}"
