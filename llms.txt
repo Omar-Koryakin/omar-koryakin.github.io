@@ -10,6 +10,22 @@
 - [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
 - [Compound interest calculator](https://omar-koryakin.github.io/tools/compound-interest-calculator.html): Watch savings grow with monthly contributions.
 - [Loan and mortgage calculator](https://omar-koryakin.github.io/tools/loan-calculator.html): Monthly payment, total interest and amortization.
+- [True position calculator](https://omar-koryakin.github.io/tools/true-position-calculator.html): GD&T true position calculator.
+- [OEE calculator](https://omar-koryakin.github.io/tools/oee-calculator.html): OEE calculator.
+- [Sample size calculator for surveys and proportions](https://omar-koryakin.github.io/tools/sample-size-calculator.html): Sample size calculator.
+- [A/B test significance calculator](https://omar-koryakin.github.io/tools/ab-test-calculator.html): A/B test calculator.
+- [Standard deviation calculator](https://omar-koryakin.github.io/tools/standard-deviation-calculator.html): Standard deviation calculator.
+- [Normal distribution and z-score calculator](https://omar-koryakin.github.io/tools/normal-distribution-calculator.html): Normal distribution calculator.
+- [Control chart calculator](https://omar-koryakin.github.io/tools/control-chart-calculator.html): I-MR control chart calculator.
+- [Ohm's law calculator](https://omar-koryakin.github.io/tools/ohms-law-calculator.html): Ohm's law calculator.
+- [Resistor color code calculator](https://omar-koryakin.github.io/tools/resistor-color-code-calculator.html): 4-band resistor color code calculator.
+- [Quadratic equation solver](https://omar-koryakin.github.io/tools/quadratic-equation-solver.html): Quadratic equation solver for ax² + bx + c = 0.
+- [Percentage calculator](https://omar-koryakin.github.io/tools/percentage-calculator.html): Percentage calculator.
+- [Profit margin and markup calculator](https://omar-koryakin.github.io/tools/margin-markup-calculator.html): Margin and markup calculator.
+- [Break-even point calculator](https://omar-koryakin.github.io/tools/break-even-calculator.html): Break-even calculator.
+- [Credit card payoff calculator](https://omar-koryakin.github.io/tools/credit-card-payoff-calculator.html): Credit card payoff calculator.
+- [Savings goal calculator](https://omar-koryakin.github.io/tools/savings-goal-calculator.html): Savings goal calculator.
+- [Engineering unit converter](https://omar-koryakin.github.io/tools/engineering-unit-converter.html): Engineering unit converter.
 
 ## Free learning material (GitHub)
 
