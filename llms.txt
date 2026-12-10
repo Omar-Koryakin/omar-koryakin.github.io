@@ -63,7 +63,7 @@
 ## Elsewhere
 
 - [qualitykit on PyPI](https://pypi.org/project/qualitykit/): `pip install qualitykit`, tested quality engineering functions (Cpk, SPC rules, Gage R&R, uncertainty, OEE).
-- [Brightline dataset on Kaggle](https://www.kaggle.com/datasets/omarkoryakin/brightline-manufacturing-sales-and-quality-data) with two ready notebooks: [SPC, Cpk and Gage R&R](https://www.kaggle.com/code/omarkoryakin/spc-cpk-and-gage-r-r-on-a-brake-disc-line) and [sales analysis with SQL](https://www.kaggle.com/code/omarkoryakin/sales-analysis-with-sql-revenue-on-time-delivery).
+- [Brightline dataset on Kaggle](https://www.kaggle.com/datasets/omarkoryakin/brightline-manufacturing-sales-and-quality-data) with three ready notebooks: [SPC, Cpk and Gage R&R](https://www.kaggle.com/code/omarkoryakin/spc-cpk-and-gage-r-r-on-a-brake-disc-line), [sales analysis with SQL](https://www.kaggle.com/code/omarkoryakin/sales-analysis-with-sql-revenue-on-time-delivery) and [a scrap p-chart, two-proportion test and supplier ANOVA](https://www.kaggle.com/code/omarkoryakin/did-the-new-press-cut-scrap-p-chart-and-anova).
 - [Kaggle profile](https://www.kaggle.com/omarkoryakin)
 
 ## Free learning material (GitHub)
