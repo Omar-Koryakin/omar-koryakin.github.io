@@ -6,6 +6,7 @@
 
 - [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html): Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements.
 - [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html): Worst case and RSS gap for any chain of dimensions.
+- [SQL detective game](https://omar-koryakin.github.io/tools/sql-detective-game.html): Solve a warehouse heist by writing SQL: six chapters, in your browser.
 - [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html): 10 exercises with instant checks on a small company database.
 - [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
 - [Compound interest calculator](https://omar-koryakin.github.io/tools/compound-interest-calculator.html): Watch savings grow with monthly contributions.
