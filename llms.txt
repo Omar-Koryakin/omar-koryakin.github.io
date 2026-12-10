@@ -12,6 +12,9 @@
 - [Monty Hall game](https://omar-koryakin.github.io/tools/monty-hall-game.html): Play it and see why switching wins 2 times in 3.
 - [Reaction time test](https://omar-koryakin.github.io/tools/reaction-time-test.html): How fast are you? Plus how far a dropped ruler would fall.
 - [Birthday paradox calculator](https://omar-koryakin.github.io/tools/birthday-paradox-calculator.html): Why 23 people give a 50% chance of a shared birthday.
+- [Excel formula quiz](https://omar-koryakin.github.io/tools/excel-formula-quiz.html): 15 questions: SUMIFS, XLOOKUP, FILTER and more.
+- [Spot the misleading chart](https://omar-koryakin.github.io/tools/misleading-charts-quiz.html): 8 chart tricks from ads and news. Can you spot them?
+- [GD&T symbols quiz](https://omar-koryakin.github.io/tools/gdt-symbols-quiz.html): 14 questions on the symbols and feature control frames.
 - [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html): 10 exercises with instant checks on a small company database.
 - [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
 - [Compound interest calculator](https://omar-koryakin.github.io/tools/compound-interest-calculator.html): Watch savings grow with monthly contributions.
