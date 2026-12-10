@@ -58,6 +58,7 @@
 - [Control chart constants](https://omar-koryakin.github.io/control-chart-constants.html): A2, D3, D4, d2, d3, A3, B3, B4, c4 for n = 2 to 25, computed.
 - [OC curve calculator](https://omar-koryakin.github.io/oc-curve-sampling-plan-calculator.html): sampling plan risk, 95% acceptance point and LTPD.
 - [8D report example](https://omar-koryakin.github.io/8d-report-example.html): a full worked 8D from complaint to closure.
+- [Cpk and control charts in Python](https://omar-koryakin.github.io/cpk-in-python.html): Cp, Cpk, X-bar R, p chart, two-proportion test and sampling plans with code and real output (qualitykit).
 - [Brightline dataset](https://omar-koryakin.github.io/dataset.html): free CC BY manufacturing data (11 tables, sales, production, SPC, Gage R&R, OEE) as CSV and SQLite.
 
 ## Elsewhere
