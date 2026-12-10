@@ -10,6 +10,7 @@
 - [Daily brain quiz](https://omar-koryakin.github.io/tools/daily-quiz.html): 5 new questions a day on data, money and science; keep a streak.
 - [Guess the correlation](https://omar-koryakin.github.io/tools/guess-the-correlation.html): A statistics game: read the scatter plot, guess r.
 - [Monty Hall game](https://omar-koryakin.github.io/tools/monty-hall-game.html): Play it and see why switching wins 2 times in 3.
+- [Reaction time test](https://omar-koryakin.github.io/tools/reaction-time-test.html): How fast are you? Plus how far a dropped ruler would fall.
 - [Birthday paradox calculator](https://omar-koryakin.github.io/tools/birthday-paradox-calculator.html): Why 23 people give a 50% chance of a shared birthday.
 - [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html): 10 exercises with instant checks on a small company database.
 - [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
@@ -56,6 +57,8 @@
 - [How many hours must I work to buy this?](https://omar-koryakin.github.io/tools/cost-in-work-hours-calculator.html): Calculator.
 - [Lottery odds calculator](https://omar-koryakin.github.io/tools/lottery-odds-calculator.html): Lottery odds calculator.
 - [Electricity cost calculator per appliance](https://omar-koryakin.github.io/tools/electricity-cost-calculator.html): Electricity cost calculator.
+- [Debt payoff calculator](https://omar-koryakin.github.io/tools/debt-payoff-calculator.html): Debt payoff planner.
+- [Unit price calculator](https://omar-koryakin.github.io/tools/unit-price-calculator.html): Unit price calculator.
 
 ## Free Excel templates
 
