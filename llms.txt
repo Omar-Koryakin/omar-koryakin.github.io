@@ -7,6 +7,10 @@
 - [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html): Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements.
 - [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html): Worst case and RSS gap for any chain of dimensions.
 - [SQL detective game](https://omar-koryakin.github.io/tools/sql-detective-game.html): Solve a warehouse heist by writing SQL: six chapters, in your browser.
+- [Daily brain quiz](https://omar-koryakin.github.io/tools/daily-quiz.html): 5 new questions a day on data, money and science; keep a streak.
+- [Guess the correlation](https://omar-koryakin.github.io/tools/guess-the-correlation.html): A statistics game: read the scatter plot, guess r.
+- [Monty Hall game](https://omar-koryakin.github.io/tools/monty-hall-game.html): Play it and see why switching wins 2 times in 3.
+- [Birthday paradox calculator](https://omar-koryakin.github.io/tools/birthday-paradox-calculator.html): Why 23 people give a 50% chance of a shared birthday.
 - [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html): 10 exercises with instant checks on a small company database.
 - [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html): 15 questions: are you ready for a data analyst job?
 - [Compound interest calculator](https://omar-koryakin.github.io/tools/compound-interest-calculator.html): Watch savings grow with monthly contributions.
@@ -50,6 +54,8 @@
 - [Hourly to salary calculator](https://omar-koryakin.github.io/tools/hourly-to-salary-calculator.html): Hourly to salary converter.
 - [Subscription cost calculator](https://omar-koryakin.github.io/tools/subscription-cost-calculator.html): Subscription calculator.
 - [How many hours must I work to buy this?](https://omar-koryakin.github.io/tools/cost-in-work-hours-calculator.html): Calculator.
+- [Lottery odds calculator](https://omar-koryakin.github.io/tools/lottery-odds-calculator.html): Lottery odds calculator.
+- [Electricity cost calculator per appliance](https://omar-koryakin.github.io/tools/electricity-cost-calculator.html): Electricity cost calculator.
 
 ## Free Excel templates
 
