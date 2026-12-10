@@ -45,6 +45,11 @@
 - [Bolt torque calculator](https://omar-koryakin.github.io/tools/bolt-torque-calculator.html): Bolt torque calculator.
 - [Takt time calculator](https://omar-koryakin.github.io/tools/takt-time-calculator.html): Takt time calculator.
 - [Rolled throughput yield](https://omar-koryakin.github.io/tools/rolled-throughput-yield-calculator.html): Rolled throughput yield calculator.
+- [FIRE calculator](https://omar-koryakin.github.io/tools/fire-calculator.html): FIRE calculator.
+- [When will I be a millionaire?](https://omar-koryakin.github.io/tools/millionaire-calculator.html): Millionaire calculator.
+- [Hourly to salary calculator](https://omar-koryakin.github.io/tools/hourly-to-salary-calculator.html): Hourly to salary converter.
+- [Subscription cost calculator](https://omar-koryakin.github.io/tools/subscription-cost-calculator.html): Subscription calculator.
+- [How many hours must I work to buy this?](https://omar-koryakin.github.io/tools/cost-in-work-hours-calculator.html): Calculator.
 
 ## Free Excel templates
 
