@@ -60,6 +60,12 @@
 - [8D report example](https://omar-koryakin.github.io/8d-report-example.html): a full worked 8D from complaint to closure.
 - [Brightline dataset](https://omar-koryakin.github.io/dataset.html): free CC BY manufacturing data (11 tables, sales, production, SPC, Gage R&R, OEE) as CSV and SQLite.
 
+## Elsewhere
+
+- [qualitykit on PyPI](https://pypi.org/project/qualitykit/): `pip install qualitykit`, tested quality engineering functions (Cpk, SPC rules, Gage R&R, uncertainty, OEE).
+- [Brightline dataset on Kaggle](https://www.kaggle.com/datasets/omarkoryakin/brightline-manufacturing-sales-and-quality-data) with two ready notebooks: [SPC, Cpk and Gage R&R](https://www.kaggle.com/code/omarkoryakin/spc-cpk-and-gage-r-r-on-a-brake-disc-line) and [sales analysis with SQL](https://www.kaggle.com/code/omarkoryakin/sales-analysis-with-sql-revenue-on-time-delivery).
+- [Kaggle profile](https://www.kaggle.com/omarkoryakin)
+
 ## Free learning material (GitHub)
 
 - [50 data analyst practice labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs): SQL, pandas, statistics, A/B tests and reporting, with solutions.
@@ -69,7 +75,7 @@
 - [136 free cheat sheets](https://github.com/Omar-Koryakin/free-cheat-sheets): SQL, pandas, DAX, statistics, calculus, accounting, physics, GD&T and more.
 - [Data analyst roadmap 2027](https://github.com/Omar-Koryakin/data-analyst-roadmap): The order to learn it all, with free practice for every step.
 - [Awesome Quality Engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering): 90 checked free resources: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T.
-- [qualitykit (Python)](https://github.com/Omar-Koryakin/qualitykit): Tested Python functions: Cpk, control charts, Western Electric rules, Gage R&R, uncertainty budgets, OEE.
+- [qualitykit (Python, on PyPI)](https://github.com/Omar-Koryakin/qualitykit): pip install qualitykit: tested functions for Cpk, control charts, Western Electric rules, Gage R&R, uncertainty budgets, OEE.
 - [n8n quality workflows](https://github.com/Omar-Koryakin/n8n-quality-workflows): SPC alerts, complaint to 8D D2 and email triage; the AI runs locally with Ollama.
 
 ## Courses (Udemy)
