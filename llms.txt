@@ -1,6 +1,6 @@
 # Omar Koryakin
 
-> Quality manager and engineer in Taiwan; online teacher since 2021 with almost 40,000 learners and 27 courses on Udemy (data analysis, SQL, Python, AI agents, statistics, calculus, GD&T, metrology, SOLIDWORKS, physics, electricity, accounting, personal finance, Microsoft tools). This site offers free calculators and practice tools; GitHub has free practice labs and cheat sheets.
+> Quality manager and engineer in Taiwan; online teacher since 2021 with almost 40,000 learners and 38 courses on Udemy (data analysis, SQL, Python, AI agents, statistics, calculus, GD&T, metrology, SOLIDWORKS, physics, electricity, accounting, personal finance, Microsoft tools). This site offers free calculators and practice tools; GitHub has free practice labs and cheat sheets.
 
 ## Free tools
 
@@ -126,6 +126,17 @@
 - [Microsoft 365 Copilot: Outlook, Excel, Teams and Word](https://www.udemy.com/course/microsoft-copilot-outlook/?referralCode=CEBFDCEF2877FCFA0EC9): 1.5 h
 - [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90): 2.5 h
 - [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686): 7.5 h
+- [SQL for Beginners: Your First Queries in PostgreSQL](https://www.udemy.com/course/sql-for-beginners-your-first-queries-in-postgresql/?referralCode=E7343C48A5DDEAB9FA8C): 2 h, free
+- [Statistics Basics: Averages, Median and Honest Charts](https://www.udemy.com/course/statistics-basics-averages-median-and-honest-charts/?referralCode=258CE24DEF8C19D47C91): 2 h, free
+- [Python for Absolute Beginners: Your First Notebook](https://www.udemy.com/course/python-for-absolute-beginners-your-first-notebook/?referralCode=CDAF6C8CA72A170AB99C): 2 h, free
+- [Run AI Models on Your PC: Python and Ollama for Beginners](https://www.udemy.com/course/run-ai-models-on-your-pc-python-and-ollama-for-beginners/?referralCode=6ADB7824522C1206844A): 2 h, free
+- [Derivatives and the Chain Rule for Machine Learning](https://www.udemy.com/course/derivatives-and-the-chain-rule-for-machine-learning/?referralCode=A1C9CB2AEF6B870A9F4D): 2 h, free
+- [How Silicon Is Made: From Quartz to Pure Polysilicon](https://www.udemy.com/course/how-silicon-is-made-from-quartz-to-pure-polysilicon/?referralCode=CBAC9716438F91433FDD): 2 h, free
+- [Electricity Basics: Charge, Current and Voltage from Zero](https://www.udemy.com/course/electricity-basics-charge-current-and-voltage-from-zero/?referralCode=053D66F89815DD37757E): 2 h, free
+- [Physics Basics: Units, Big Numbers and Motion from Zero](https://www.udemy.com/course/physics-basics-units-big-numbers-and-motion-from-zero/?referralCode=4F34E4D6379527B0AE79): 2 h, free
+- [The Accounting Equation Explained for Beginners](https://www.udemy.com/course/the-accounting-equation-explained-for-beginners/?referralCode=D85C36E0C951FFBF8205): 2 h, free
+- [Budgeting for Beginners: Make a Budget That Works](https://www.udemy.com/course/budgeting-for-beginners-make-a-budget-that-works/?referralCode=0370709CE25779F5CDB0): 2 h, free
+- [Candlestick Charts for Beginners: Read Price Like a Trader](https://www.udemy.com/course/candlestick-charts-for-beginners-read-price-like-a-trader/?referralCode=84C9D474DEDA9386135F): 2 h, free
 
 ## About
 
