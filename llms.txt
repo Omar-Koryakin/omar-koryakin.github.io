@@ -1,6 +1,6 @@
 # Omar Koryakin
 
-> Quality manager and engineer in Taiwan; online teacher since 2021 with almost 40,000 learners and 38 courses on Udemy (data analysis, SQL, Python, AI agents, statistics, calculus, GD&T, metrology, SOLIDWORKS, physics, electricity, accounting, personal finance, Microsoft tools). This site offers free calculators and practice tools; GitHub has free practice labs and cheat sheets.
+> Quality manager and engineer in Taiwan; online teacher on Udemy since 2021 with tens of thousands of learners (data analysis, SQL, Python, AI agents, statistics, calculus, GD&T, metrology, SOLIDWORKS, physics, electricity, accounting, personal finance, Microsoft tools). This site offers free calculators and practice tools; GitHub has free practice labs and cheat sheets.
 
 ## Free tools
 
