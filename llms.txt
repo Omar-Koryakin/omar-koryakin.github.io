@@ -106,7 +106,7 @@
 - [AI Agents & Agentic AI with Python, Ollama & n8n](https://www.udemy.com/course/ai-agents-with-python-ollama-n8n-free-local-automation/?referralCode=3CFFC396868F9AE22ECE): 20.5 h
 - [Statistics & Probability for Data Science & Business](https://www.udemy.com/course/statistics-probability-from-zero-real-life-examples/?referralCode=B4E03C5D83E52D935283): 9.5 h
 - [Calculus for Machine Learning & AI: Gradients to Diffusion](https://www.udemy.com/course/calculus-for-machine-learning-ai-gradients-to-diffusion/?referralCode=D9E7730D2961B6833489): 10 h
-- [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778): 22 h
+- [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778): 18 h
 - [GD&T Mastery: Geometric Dimensioning & Tolerancing](https://www.udemy.com/course/gdt-mastery-geometric-dimensioning-tolerancing/?referralCode=6366457666A4D5135B28): 1.5 h
 - [Geometric Dimensioning and Tolerancing GD&T for Engineering](https://www.udemy.com/course/geometric-dimensioning-and-tolerancing-gdt-mastery/?referralCode=6DB56D770C3FAAAB648D): 1 h
 - [Metrology for Professionals: Precision in Manufacturing](https://www.udemy.com/course/metrology-for-professionals-precision-in-manufacturing/?referralCode=4A83EEA2304A4C4B6311): 2.5 h
