@@ -100,6 +100,7 @@
 ## Courses (Udemy)
 
 - [Data Analyst Bootcamp: SQL, Python & Power BI, Real Projects](https://www.udemy.com/course/data-analyst-bootcamp-sql-python-power-bi-real-projects/?referralCode=BF117AEA4BF3EC14A1E9): 98 h
+- [CompTIA Data+ (DA0-002) Exam Prep: Hands-On with Real Data](https://www.udemy.com/course/comptia-data-da0-002-exam-prep-hands-on-with-real-data/?referralCode=3F25B44AFFDE99DF0032): 35 h
 - [Python for Data Science and Machine Learning from Scratch](https://www.udemy.com/course/python-and-data-science/?referralCode=96288778ED4409DAC96D): 22 h
 - [Python for Data Analysis & Automation: Zero to Real Projects](https://www.udemy.com/course/python-for-data-analysis-automation-zero-to-real-projects/?referralCode=D6820F719D8C4D7B1A5C): 21 h
 - [AI Agents & Agentic AI with Python, Ollama & n8n](https://www.udemy.com/course/ai-agents-with-python-ollama-n8n-free-local-automation/?referralCode=3CFFC396868F9AE22ECE): 20.5 h
